@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NamazGuard</string>
+    <string name="app_tagline">Protect Your Peace During Prayer</string>
+    <string name="app_subtitle_short">Peace in Prayer</string>
+    <string name="splash_dua">May Allah make it easy for you</string>
+    <string name="splash_loading">Loading...</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+    <string name="notification_channel_name">Prayer Protection</string>
+    <string name="notification_channel_desc">Alerts when prayer-time call protection and silent mode are active</string>
+</resources>

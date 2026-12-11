@@ -1,0 +1,6 @@
+{
+  "name": "NamazGuard",
+  "description": "Protect Your Peace During Prayer — smart prayer-time call blocker and automatic silent mode for focused Salah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
